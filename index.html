@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>S’exprimer sur les réseaux sociaux</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 20px 40px;
+        }
+        h1 {
+            color: #006699;
+        }
+        .espace {
+            background-color: #ffffff;
+            border-left: 5px solid #006699;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        .public { border-color: #28a745; }
+        .prive { border-color: #ffc107; }
+        .personnel { border-color: #dc3545; }
+        button.correction-btn {
+            background-color: #006699;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button {
+            background-color: #006699;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button.correction-btn:hover {
+            background-color: #004466;
+        }
+        button:hover {
+            background-color: #004466;
+        }
+        .correction {
+            background-color: #e0f7fa;
+            border-left: 5px solid #006699;
+            padding: 15px;
+            margin-top: 10px;
+            display: none;
+            white-space: pre-wrap;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #8a9900;
+            color: white;
+        }
+         label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        textarea {
+            width: 100%;
+            min-height: 80px;
+            margin-top: 6px;
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            resize: vertical;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+         .answer {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #e1f5fe;
+            border-left: 5px solid #03a9f4;
+            display: none;
+            white-space: pre-wrap;
+        }
+         ol, ul {
+            margin-left: 20px;
+        }
+        p.instructions {
+            font-style: italic;
+            color: #555;
+            margin-top: 5px;
+        }
+        h1{
+            color: #dc3545;
+            text-align:center ;
+            margin-bottom: 60px;
+        }
+        h2{ color: #28a745;}
+        .watermark {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 80px;
+      color: rgba(224, 26, 26, 0.09); /* très pâle */
+      pointer-events: none;
+      user-select: none;
+      white-space: nowrap;
+      z-index: 0;
+    }
+    </style>
+</head>
+<body>
+<h4>Professeur: Hamdaoui Fethia</h4>
+  <div class="watermark">Hamdaoui Fethia</div>
+
+    <h1>S’exprimer sur les réseaux sociaux</h1>
+
+    <p>Sur les réseaux sociaux, il est important de faire attention à l’endroit où l’on publie nos messages ou photos. Chaque espace a ses règles et ses conséquences.</p>
+
+    <div class="espace public">
+    <h2>🟢 Espace Public</h2>
+
+    <p><strong>Définition :</strong><br>
+        Un espace public sur les réseaux sociaux est un endroit où <strong>tout le monde peut voir ce que vous publiez</strong>, même des personnes que vous ne connaissez pas.
+    </p>
+
+    <p><strong>Exemples :</strong></p>
+    <ul>
+        <li>Une publication publique sur Facebook, TikTok ou Instagram</li>
+        <li>Un commentaire laissé sur une page ou une vidéo publique</li>
+        <li>Une vidéo publiée en mode public sur YouTube</li>
+    </ul>
+
+    <p><strong>Caractéristiques :</strong></p>
+    <ul>
+        <li>📢 Visible par tous, y compris les personnes non connectées</li>
+        <li>🧍 Peut être consulté par des inconnus</li>
+        <li>🔍 Peut apparaître dans les résultats de recherche (Google, etc.)</li>
+    </ul>
+
+    <p><strong>Conseils :</strong></p>
+    <ul>
+        <li>Ne publiez jamais d’informations personnelles (adresse, téléphone, école...)</li>
+        <li>Évitez les contenus que vous pourriez regretter plus tard</li>
+        <li>Demandez-vous toujours : <em>« Est-ce que je veux que tout le monde voie cela ? »</em></li>
+    </ul>
+
+    <p><strong>⚠ Avertissement :</strong><br>
+        Tout ce que vous publiez dans un espace public peut être <strong>copié, partagé ou mal interprété</strong>.<br>
+        Une fois en ligne, il est souvent <strong>impossible de le supprimer complètement</strong>.
+    </p>
+</div>
+
+
+    <div class="espace prive">
+    <h2>🟡 Espace Privé</h2>
+
+    <p><strong>Définition :</strong><br>
+        Un espace privé sur les réseaux sociaux est un espace où <strong>seules certaines personnes peuvent voir ce que vous publiez</strong> : vos amis, un groupe restreint ou une liste spécifique.
+    </p>
+
+    <p><strong>Exemples :</strong></p>
+    <ul>
+        <li>Une story visible uniquement par vos amis proches</li>
+        <li>Un message partagé dans un groupe privé ou fermé</li>
+        <li>Une publication avec des paramètres de confidentialité limités à certains contacts</li>
+    </ul>
+
+    <p><strong>Caractéristiques :</strong></p>
+    <ul>
+        <li>🔒 Plus sécurisé que l’espace public</li>
+        <li>👥 Partagé avec un cercle restreint (amis, groupe)</li>
+        <li>⚠ Peut tout de même être capturé ou partagé sans votre accord</li>
+    </ul>
+
+    <p><strong>Conseils :</strong></p>
+    <ul>
+        <li>Choisissez bien à qui vous partagez vos publications</li>
+        <li>Utilisez les paramètres de confidentialité avec attention</li>
+        <li>Ne faites jamais entièrement confiance à la "vie privée" en ligne</li>
+    </ul>
+
+    <p><strong>⚠ Avertissement :</strong><br>
+        Même dans un espace privé, vos publications peuvent être <strong>repartagées, copiées ou rendues publiques</strong> sans votre accord.<br>
+        Restez toujours prudent avec ce que vous partagez.
+    </p>
+</div>
+
+
+    <div class="espace personnel">
+    <h2>🔴 Espace Personnel</h2>
+
+    <p><strong>Définition :</strong><br>
+        Un espace personnel est un endroit **visible uniquement par vous-même**. Il sert à conserver des contenus privés, en attente ou à usage strictement personnel.
+    </p>
+
+    <p><strong>Exemples :</strong></p>
+    <ul>
+        <li>Un brouillon d’une publication non encore envoyée</li>
+        <li>Des notes personnelles enregistrées dans une application</li>
+        <li>Des messages sauvegardés ou archivés uniquement pour vous</li>
+    </ul>
+
+    <p><strong>Caractéristiques :</strong></p>
+    <ul>
+        <li>🧠 Espace de réflexion et de préparation</li>
+        <li>👁️‍🗨️ Non visible par d’autres personnes</li>
+        <li>🔐 Offre un maximum de confidentialité</li>
+    </ul>
+
+    <p><strong>Conseils :</strong></p>
+    <ul>
+        <li>Utilisez cet espace pour réfléchir avant de publier</li>
+        <li>Rédigez vos idées ou messages sensibles ici avant de les partager</li>
+        <li>Gardez vos informations personnelles importantes dans cet espace</li>
+    </ul>
+
+    <p><strong>🧠 Astuce :</strong><br>
+        Avant de publier quelque chose, commencez par l’écrire dans votre espace personnel. Cela vous permet de **prendre du recul** et de **mieux réfléchir** à ce que vous voulez vraiment partager.
+    </p>
+</div>
+
+    <p><em>Avant de publier, demande-toi : "À qui est-ce que je m’adresse ? Est-ce que cela pourrait me poser problème plus tard ?"</em></p>
+<h2>Exercices </h1>
+
+    <!-- Exercice 1 -->
+    <section id="ex1">
+        <h2>1. Classer les publications</h2>
+        <p>Pour chaque situation, coche la case correspondant à l’espace de publication approprié.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Publication / Situation</th>
+                    <th>Public</th>
+                    <th>Privé</th>
+                    <th>Personnel</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Story visible par tous</td>
+                    <td><input type="radio" name="ex1-1" value="public" /></td>
+                    <td><input type="radio" name="ex1-1" value="prive" /></td>
+                    <td><input type="radio" name="ex1-1" value="personnel" /></td>
+                </tr>
+                <tr>
+                    <td>Note dans une application de mémo</td>
+                    <td><input type="radio" name="ex1-2" value="public" /></td>
+                    <td><input type="radio" name="ex1-2" value="prive" /></td>
+                    <td><input type="radio" name="ex1-2" value="personnel" /></td>
+                </tr>
+                <tr>
+                    <td>Message envoyé à un groupe WhatsApp</td>
+                    <td><input type="radio" name="ex1-3" value="public" /></td>
+                    <td><input type="radio" name="ex1-3" value="prive" /></td>
+                    <td><input type="radio" name="ex1-3" value="personnel" /></td>
+                </tr>
+                <tr>
+                    <td>Brouillon d’un post Instagram non publié</td>
+                    <td><input type="radio" name="ex1-4" value="public" /></td>
+                    <td><input type="radio" name="ex1-4" value="prive" /></td>
+                    <td><input type="radio" name="ex1-4" value="personnel" /></td>
+                </tr>
+                <tr>
+                    <td>Commentaire sur une vidéo YouTube</td>
+                    <td><input type="radio" name="ex1-5" value="public" /></td>
+                    <td><input type="radio" name="ex1-5" value="prive" /></td>
+                    <td><input type="radio" name="ex1-5" value="personnel" /></td>
+                </tr>
+                <tr>
+                    <td>Photo partagée avec 5 amis proches</td>
+                    <td><input type="radio" name="ex1-6" value="public" /></td>
+                    <td><input type="radio" name="ex1-6" value="prive" /></td>
+                    <td><input type="radio" name="ex1-6" value="personnel" /></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <button class="correction-btn" onclick="toggleCorrection('corr1')">Voir la correction</button>
+        <div id="corr1" class="correction">
+Public : story visible par tous, commentaire sur vidéo YouTube  
+Privé : message envoyé à un groupe WhatsApp, photo partagée avec amis proches  
+Personnel : note dans mémo, brouillon post Instagram  
+        </div>
+    </section>
+
+   
+    
+
+    <script>
+        function toggleCorrection(id) {
+            const el = document.getElementById(id);
+            if (el.style.display === "block") {
+                el.style.display = "none";
+            } else {
+                el.style.display = "block";
+            }
+        }
+    </script>
+<section>
+        <h2>2. Créer un brouillon de publication</h2>
+        <p>Ouvrez un éditeur de texte et rédigez un brouillon de publication que vous n’allez pas publier immédiatement.</p>
+        <label for="rep3">Copiez ici votre brouillon :</label>
+        <textarea id="rep3" ></textarea>
+        <button onclick="toggleAnswer('ans3')">Voir un exemple de brouillon</button>
+        <div id="ans3" class="answer">
+"Demain, je présenterai mon projet sur la Révolution française. Je dois encore revoir mes notes."  
+Cela permet de préparer son message tranquillement avant de le partager.
+        </div>
+    </section>
+
+   
+
+<section>
+        <h2>3. Sensibilisation à la sécurité</h2>
+        <p>Listez 5 informations personnelles qu'il ne faut jamais publier en public (ex : adresse, numéro de téléphone).</p>
+        <label for="rep5">Votre liste :</label>
+        <textarea id="rep5" ></textarea>
+        <button onclick="toggleAnswer('ans5')">Voir une liste possible</button>
+        <div id="ans5" class="answer">
+1. Adresse personnelle  
+2. Numéro de téléphone  
+3. Mot de passe  
+4. Informations bancaires  
+5. Photos privées ou embarrassantes
+        </div>
+    </section>
+
+<script>
+    function toggleAnswer(id) {
+        const el = document.getElementById(id);
+        if(el.style.display === "block") {
+            el.style.display = "none";
+        } else {
+            el.style.display = "block";
+            el.scrollIntoView({behavior: "smooth"});
+        }
+    }
+</script>
+
+
+
+
+
+    <!-- Exercice  -->
+    <section>
+        <h2>4. Créer et classer des fichiers</h2>
+        <p>Sur votre ordinateur :</p>
+        <ul>
+            <li>Créez 3 dossiers : <em>Espace_Public</em>, <em>Espace_Privé</em>, <em>Espace_Personnel</em>.</li>
+            <li>Dans chaque dossier, créez un fichier texte (Bloc-notes) avec un exemple de contenu adapté.</li>
+        </ul>
+        <label for="rep1">Décrivez ici les noms et contenus de vos fichiers :</label>
+        <textarea id="rep1" ></textarea>
+        <button onclick="toggleAnswer('ans1')">Voir un exemple de réponse</button>
+        <div id="ans1" class="answer">
+Espace_Public/projet_classe.txt : "Notre projet d’histoire est visible par toute la classe."  
+Espace_Privé/message_amis.txt : "Retrouvons-nous pour réviser ensemble vendredi."  
+Espace_Personnel/idee_exposé.txt : "Penser à préparer un résumé sur la Révolution française."
+        </div>
+    </section>
+
+    <!-- Exercice 2 -->
+    <section>
+        <h2>5. Vérifier les paramètres de confidentialité (simulation)</h2>
+        <p>Ouvrez un réseau social ou un compte test et répondez :</p>
+        <ol>
+            <li>Qui peut voir vos publications ?</li>
+            <li>Qui peut vous envoyer des messages ?</li>
+            <li>Votre profil est-il visible sur les moteurs de recherche ?</li>
+            <li>Pouvez-vous limiter l’accès à vos stories ?</li>
+        </ol>
+        <label for="rep2">Écrivez vos réponses ici :</label>
+        <textarea id="rep2" ></textarea>
+        <button onclick="toggleAnswer('ans2')">Voir des réponses types</button>
+        <div id="ans2" class="answer">
+- Publications visibles uniquement par mes amis.  
+- Messages acceptés seulement de mes contacts.  
+- Mon profil n’apparaît pas dans Google.  
+- Je peux limiter mes stories à certains amis seulement.
+        </div>
+    </section>
+ <!-- Exercice 4 -->
+    <section>
+        <h2>6. Recherche guidée sur Internet</h2>
+        <p>Sur Internet, trouvez des exemples de :</p>
+        <ul>
+            <li>Publication publique</li>
+            <li>Publication privée</li>
+            <li>Espace personnel (ex : brouillon, note privée)</li>
+        </ul>
+        <label for="rep4">Décrivez vos exemples (liens, captures ou descriptions) :</label>
+        <textarea id="rep4" ></textarea>
+        <button onclick="toggleAnswer('ans4')">Voir des exemples</button>
+        <div id="ans4" class="answer">
+- Publication publique : Page Facebook d’une célébrité accessible à tous.  
+- Publication privée : Message dans un groupe Facebook fermé.  
+- Espace personnel : Notes enregistrées dans une application comme Google Keep.
+        </div>
+    </section>
+    
+<br><br>
+</body>
+</html>
